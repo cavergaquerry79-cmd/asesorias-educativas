@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PolloMatic | Asesorías de Matemáticas y Física</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#f5f7fa;
+    color:#333;
+}
+
+/* HEADER */
+header{
+    background:#003566;
+    color:white;
+    padding:15px 8%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    position:sticky;
+    top:0;
+    z-index:1000;
+    box-shadow:0 2px 10px rgba(0,0,0,0.2);
+}
+
+.logo{
+    display:flex;
+    align-items:center;
+    gap:10px;
+    font-size:28px;
+    font-weight:bold;
+}
+
+.logo span{
+    font-size:45px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin-left:25px;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+nav a:hover{
+    color:#FFC300;
+}
+
+/* HERO */
+.hero{
+    min-height:90vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:40px;
+    background:linear-gradient(135deg,#003566,#00509d);
+    color:white;
+}
+
+.hero-content{
+    max-width:900px;
+    animation:fadeIn 1.5s ease;
+}
+
+.hero-logo{
+    font-size:120px;
+    margin-bottom:10px;
+}
+
+.hero h1{
+    font-size:4rem;
+    margin-bottom:20px;
+}
+
+.hero p{
+    font-size:1.3rem;
+    margin-bottom:30px;
+    line-height:1.7;
+}
+
+.btn{
+    display:inline-block;
+    padding:15px 30px;
+    margin:10px;
+    background:#FFC300;
+    color:#003566;
+    text-decoration:none;
+    font-weight:bold;
+    border-radius:30px;
+    transition:.3s;
+}
+
+.btn:hover{
+    transform:translateY(-5px);
+}
+
+/* SECCIONES */
+.section{
+    padding:80px 10%;
+}
+
+.section h2{
+    text-align:center;
+    font-size:2.5rem;
+    color:#003566;
+    margin-bottom:40px;
+}
+
+.info-box{
+    background:white;
+    max-width:1000px;
+    margin:auto;
+    padding:40px;
+    border-radius:20px;
+    box-shadow:0 5px 15px rgba(0,0,0,.1);
+    line-height:1.8;
+}
+
+.info-box h3{
+    color:#003566;
+    margin-bottom:20px;
+    font-size:1.8rem;
+}
+
+.info-box h4{
+    color:#00509d;
+    margin-top:20px;
+}
+
+.info-box ul{
+    margin-left:25px;
+    margin-top:10px;
+}
+
+/* CONTACTO */
+.contacto{
+    background:#003566;
+    color:white;
+}
+
+.contacto form{
+    max-width:700px;
+    margin:auto;
+}
+
+.contacto input,
+.contacto textarea{
+    width:100%;
+    padding:15px;
+    margin:10px 0;
+    border:none;
+    border-radius:10px;
+    font-size:16px;
+}
+
+.contacto button{
+    background:#FFC300;
+    color:#003566;
+    border:none;
+    padding:15px 30px;
+    font-weight:bold;
+    border-radius:10px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.contacto button:hover{
+    transform:scale(1.05);
+}
+
+/* FOOTER */
+footer{
+    background:#001d3d;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+/* WHATSAPP */
+.whatsapp{
+    position:fixed;
+    right:20px;
+    bottom:20px;
+    width:60px;
+    height:60px;
+    border-radius:50%;
+    background:#25D366;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-decoration:none;
+    font-size:30px;
+    color:white;
+    box-shadow:0 4px 15px rgba(0,0,0,0.3);
+}
+
+/* ANIMACIÓN */
+@keyframes fadeIn{
+    from{
+        opacity:0;
+        transform:translateY(30px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+/* RESPONSIVE */
+@media(max-width:768px){
+
+    header{
+        flex-direction:column;
+    }
+
+    nav{
+        margin-top:10px;
+    }
+
+    nav a{
+        margin:0 10px;
+    }
+
+    .hero h1{
+        font-size:2.5rem;
+    }
+
+    .hero-logo{
+        font-size:90px;
+    }
+
+    .info-box{
+        padding:25px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">
+        <span>🐔</span>
+        PolloMatic
+    </div>
+
+    <nav>
+        <a href="#inicio">Inicio</a>
+        <a href="#asesorias">Asesorías</a>
+        <a href="#contacto">Contacto</a>
+    </nav>
+</header>
+
+<section class="hero" id="inicio">
+    <div class="hero-content">
+
+        <div class="hero-logo">🐔📚⚡</div>
+
+        <h1>PolloMatic</h1>
+
+        <p>
+            Asesorías dinámicas de Matemáticas y Física para estudiantes
+            de primaria y secundaria. Aprender nunca fue tan sencillo,
+            divertido y efectivo.
+        </p>
+
+        <a href="#asesorias" class="btn">
+            Conoce nuestras asesorías
+        </a>
+
+        <a href="#contacto" class="btn">
+            Solicita información
+        </a>
+
+    </div>
+</section>
+
+<section class="section" id="asesorias">
+
+    <h2>📚 Nuestras Asesorías</h2>
+
+    <div class="info-box">
+
+        <h3>
+            🐔 Asesorías de Matemáticas y Física para Primaria y Secundaria
+        </h3>
+
+        <p>
+            En PolloMatic ayudamos a los estudiantes a comprender mejor
+            las matemáticas y la física mediante explicaciones claras,
+            actividades prácticas y acompañamiento personalizado.
+        </p>
+
+        <h4>📐 Matemáticas</h4>
+
+        <ul>
+            <li>Operaciones básicas</li>
+            <li>Fracciones y porcentajes</li>
+            <li>Álgebra</li>
+            <li>Geometría</li>
+            <li>Trigonometría básica</li>
+            <li>Resolución de problemas</li>
+        </ul>
+
+        <h4>⚡ Física</h4>
+
+        <ul>
+            <li>Movimiento y velocidad</li>
+            <li>Fuerzas</li>
+            <li>Energía</li>
+            <li>Electricidad básica</li>
+            <li>Leyes fundamentales de la física</li>
+            <li>Aplicaciones prácticas</li>
+        </ul>
+
+        <h4>🎯 Nuestro objetivo</h4>
+
+        <p>
+            Buscamos que cada estudiante fortalezca sus conocimientos,
+            mejore su rendimiento académico y gane confianza para resolver
+            ejercicios y enfrentar evaluaciones con seguridad.
+        </p>
+
+    </div>
+
+</section>
+
+<section class="section contacto" id="contacto">
+
+    <h2>📞 Contáctanos</h2>
+
+    <form>
+
+        <input type="text" placeholder="Nombre completo" required>
+
+        <input type="email" placeholder="Correo electrónico" required>
+
+        <textarea rows="5"
+        placeholder="Escribe aquí tu mensaje o duda"></textarea>
+
+        <button type="submit">
+            Enviar solicitud
+        </button>
+
+    </form>
+
+</section>
+
+<footer>
+    © 2026 PolloMatic 🐔 | Asesorías de Matemáticas y Física
+</footer>
+
+<a href="#" class="whatsapp">💬</a>
+
+</body>
+</html>
